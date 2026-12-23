@@ -153,6 +153,7 @@ nav{white-space:nowrap}nav a.l{white-space:nowrap}
 .shots .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,28px)}
 .shots .shot{display:block;justify-self:center;width:100%;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px -28px rgba(0,0,0,.55),0 0 0 1px var(--line);background:#1e1e1e;transition:transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .6s}
 .shots .shot:first-child{grid-column:1/-1}
+.shots .shot:last-child:nth-child(even){grid-column:1/-1}
 .shots .shot:hover{transform:translateY(-4px);box-shadow:0 40px 90px -30px rgba(0,0,0,.6),0 0 0 1px var(--line)}
 .shots img{display:block;width:100%;height:auto}
 @media(max-width:640px){.shots .grid{grid-template-columns:1fr}}
